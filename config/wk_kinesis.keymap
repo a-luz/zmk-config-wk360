@@ -25,17 +25,6 @@
         };
     };
 
-    combos {
-        compatible = "zmk,combos";
-
-        game_mode {
-            timeout-ms = <50>;
-            key-positions = <58 59>;
-            layers = <0>;
-            bindings = <&to 2>;
-        };
-    };
-
     keymap {
         compatible = "zmk,keymap";
 
@@ -46,7 +35,7 @@
 &kp TAB    &kp Q      &kp W         &kp E   &kp R   &kp T                                                                                                  &kp Y   &kp U   &kp I      &kp O             &kp P              &kp BSLH
 &kp ESC    &kp A      &kp S         &kp D   &kp F   &kp G                  &kp LEFT_CONTROL  &kp LEFT_ALT      &kp LEFT_ALT  &kp RIGHT_CONTROL             &kp H   &kp J   &kp K      &kp L             &kp SEMI           &kp SQT
 &kp LSHFT  &kp Z      &kp X         &kp C   &kp V   &kp B                                    &kp HOME          &kp END                                     &kp N   &kp M   &kp COMMA  &kp DOT           &kp FSLH           &kp RSHFT
-           &kp GRAVE  &kp CAPSLOCK  &mo 1   &mo 1           &kp BACKSPACE  &kp RETURN        &kp LEFT_GUI      &kp LEFT_GUI  &kp ENTER          &kp SPACE          &mo 1   &tog 2     &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+           &kp GRAVE  &to 2  &mo 1   &mo 1           &kp BACKSPACE  &kp RETURN        &kp LEFT_GUI      &kp LEFT_GUI  &kp ENTER          &kp SPACE          &mo 1   &tog 2     &kp LEFT_BRACKET  &kp RIGHT_BRACKET
             >;
         };
 
@@ -56,18 +45,18 @@
 &trans  &trans  &trans    &kp UP_ARROW  &trans     &trans                                                      &trans  &trans  &trans  &trans   &trans   &trans
 &trans  &trans  &kp LEFT  &kp DOWN      &kp RIGHT  &trans          &trans  &trans      &trans  &trans          &trans  &trans  &trans  &trans   &trans   &trans
 &trans  &trans  &trans    &trans        &trans     &trans                  &trans      &trans                  &trans  &trans  &trans  &trans   &trans   &trans
-        &bootloader  &trans    &trans        &trans             &trans  &trans  &trans      &trans  &trans  &trans          &trans  &trans  &trans   &trans
+        &bootloader  &kp CAPSLOCK    &trans        &trans             &trans  &trans  &trans      &trans  &trans  &trans          &trans  &trans  &trans   &trans
             >;
         };
 
         layer_2 {
             display-name = "Arrows";
             bindings = <
-&trans  &trans  &trans    &trans        &trans     &trans                                                      &trans  &trans  &trans  &trans   &trans   &trans
+&kp F17  &trans  &trans    &trans        &trans     &trans                                                      &trans  &trans  &trans  &trans   &trans   &trans
 &trans  &kp F14  &kp KP_N7  &kp UP_ARROW  &kp KP_N9  &trans                                                      &trans  &trans  &trans  &trans   &trans   &trans
 &trans  &kp F13  &kp LEFT  &kp DOWN      &kp RIGHT  &trans          &trans  &trans      &trans  &trans          &trans  &trans  &trans  &trans   &trans   &trans
 &trans  &kp F15  &kp KP_N1  &kp F16    &kp KP_N3  &trans                  &trans      &trans                  &trans  &trans  &trans  &trans   &trans   &trans
-        &trans  &trans    &trans        &trans             &trans  &game_enter  &trans      &trans  &game_enter  &trans          &trans  &tog 2  &trans   &trans
+        &trans  &to 0    &trans        &trans             &trans  &game_enter  &trans      &trans  &game_enter  &trans          &trans  &tog 2  &trans   &trans
             >;
         };
 
